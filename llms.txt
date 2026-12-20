@@ -1,0 +1,34 @@
+# FixRemedy
+
+> Penetration testing and security remediation for AI-built ("vibe-coded") applications preparing to launch. Founded 2025, based in Saudi Arabia.
+
+FixRemedy finds the vulnerabilities AI coding tools leave behind (exposed secrets, client-side API keys, broken access control, business-logic flaws such as $0 prices), fixes the code and retests the app before launch. Non-technical founders get every issue explained in plain English.
+
+## Services and pricing
+- Free browser scan ($0): public, browser-side checks. No login, no source code access.
+- Deep scan ($99): API and database checks with signed authorization and a test account.
+- Full manual audit and penetration test (from $1,500): fixed quote upfront, code fixes for every finding, one retest included.
+
+## Process
+1. Fixed quote  2. Engineers attempt to hack the app  3. Engineers fix the vulnerabilities  4. Retest before launch
+
+## Data handling
+Automated scans never access or store source code. Full audits need temporary read access, a test login and written permission.
+
+## Pages
+- https://fixremedy.com/
+- https://fixremedy.com/services/
+- https://fixremedy.com/pricing/
+- https://fixremedy.com/how-it-works/
+- https://fixremedy.com/free-scan/
+- https://fixremedy.com/why-human-testing/
+- https://fixremedy.com/security/
+- https://fixremedy.com/about/
+- https://fixremedy.com/faq/
+- https://fixremedy.com/contact/
+- https://fixremedy.com/authorization/
+- https://fixremedy.com/privacy/
+- https://fixremedy.com/terms/
+- https://fixremedy.com/cookies/
+
+Contact: hello@fixremedy.com
